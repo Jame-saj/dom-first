@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dom Tour</title>
+  <style>
+    h1{
+      color:greenyellow;
+    }
+  </style>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<section id="old-dhaka"  class="songs">
+    <h1>This is my header no banner</h1>
+    <h1>Welcome to my DOM</h1>
+    <p >Lorems <span>consectetur</span> ipsum dolor sit amet consectetur adipisicing elit. Porro, necessitatibus!</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <span>Lorem ipsum dolor sit amet.</span>
+    <ul>
+      <li>safayet</li>
+      <li class="international">Bonobash</li>
+      <li>Jalali Set</li>
+    </ul>
+</section>
+<section class="food">
+  <h1 id="food-title">Food I Love</h1>
+ <ul id="band"> 
+  <li>Rice</li>
+  <li>fish</li>
+  <li class="foreign">meat</li>
+  <li class="foreign">daal</li>
+  <li class="foreign">dim</li>
+  <li>begun</li>
+ </ul>
+</section>
+
+
+  
+  
+  
+  
+  
+  
+  
+  <script>
+    console.log('First Javascript');
+    console.log('hi bd');
+    const student={
+      name:'Abul Mia',
+      id: 121,
+      study:function(subject){
+        console.log('Studying subject: ', subject );
+      }
+    }
+    const bye=document.getElementsByTagName('li');
+    console.log(bye);
+    for(const li of bye)
+    {
+      console.log(li.innerText);
+    }
+  const allHeadings= document.getElementsByTagName('h1');
+  for(const heading of allHeadings)
+  {
+    console.log(heading.innerText);
+  }
+   const allParagraphs = document.getElementsByTagName('p');
+    for (const paragraph of allParagraphs) {
+      console.log(paragraph.innerText);
+    }
+
+const spanTag =document.getElementsByTagName('span');
+for(const allSpan of spanTag)
+{
+  console.log(allSpan.innerText);
+}
+const foodTitle=document.getElementById('food-title');
+console.log(foodTitle.innerText);
+foodTitle.innerText='food died';
+
+const bandTitle= document.getElementById('band');
+console.log(bandTitle.innerText);
+bandTitle.innerText='oky bye';
+const foreignElement= document.getElementsByClassName('foreign');
+console.log(foreignElement);
+for(const element of foreignElement)
+{
+  console.log(element.innerText);
+}
+const spansTag=document.querySelectorAll('#old-dhaka p span');
+console.log(spansTag);
+for(const daw of spansTag)
+{
+  console.log(daw);
+}
+
+
+
+
+
+
+
+
+  </script>
+  <script src="js/hello.js"> </script>
+
+
+
+</body>
+</html>
